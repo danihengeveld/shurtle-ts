@@ -38,9 +38,9 @@
   },
   "dependencies": {
     "@clerk/nextjs": "7.10.7",
-    "@neondatabase/serverless": "1.2.1",
-    "@upstash/ratelimit": "2.2.1",
-    "@upstash/redis": "1.41.0",
+    "@neondatabase/serverless": "1.2.2",
+    "@upstash/ratelimit": "2.2.3",
+    "@upstash/redis": "1.41.1",
     "@vercel/analytics": "2.0.1",
     "@vercel/functions": "3.11.3",
     "@vercel/speed-insights": "2.1.0",
